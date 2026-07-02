@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    line-height:1.6;
+}
+
+#navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#333;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+#navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+#navbar ul li{
+    margin-left:20px;
+}
+
+#navbar ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+#navbar ul li a:hover{
+    color:yellow;
+}
+
+section{
+    min-height:100vh;
+    padding:100px 30px;
+    text-align:center;
+}
+
+#home{
+    background:#f4f4f4;
+}
+
+#about{
+    background:#d6eaf8;
+}
+
+#services{
+    background:#fcf3cf;
+}
+
+.card{
+    background:white;
+    width:300px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+}
+
+#contact{
+    background:#d5f5e3;
+}
+
+input,textarea{
+    width:300px;
+    padding:10px;
+}
+
+button{
+    padding:10px 20px;
+    background:#333;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:blue;
+}
+
+footer{
+    background:black;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+@media(max-width:768px){
+
+    #navbar{
+        flex-direction:column;
+    }
+
+    #navbar ul{
+        flex-direction:column;
+        margin-top:10px;
+    }
+
+    #navbar ul li{
+        margin:10px 0;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    input,textarea{
+        width:90%;
+    }
+}
